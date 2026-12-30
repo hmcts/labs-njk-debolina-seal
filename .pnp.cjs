@@ -49,7 +49,7 @@ const RAW_RUNTIME_STATE =
           ["@types/jest", "npm:29.5.14"],\
           ["@types/lodash", "npm:4.14.195"],\
           ["@types/node", "npm:22.16.0"],\
-          ["@types/nunjucks", "npm:3.2.6"],\
+          ["@types/nunjucks", "npm:3.2.7"],\
           ["@types/pa11y", "npm:5.3.7"],\
           ["@types/require-directory", "npm:2.1.6"],\
           ["@types/serve-favicon", "npm:2.5.7"],\
@@ -92,7 +92,7 @@ const RAW_RUNTIME_STATE =
           ["mini-css-extract-plugin", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:2.7.6"],\
           ["nock", "npm:13.3.1"],\
           ["nodemon", "npm:2.0.22"],\
-          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.4"],\
+          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.5"],\
           ["pa11y", "npm:8.0.0"],\
           ["playwright", "npm:1.46.0"],\
           ["postcss", "npm:8.5.6"],\
@@ -6254,10 +6254,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@types/nunjucks", [\
-      ["npm:3.2.6", {\
-        "packageLocation": "./.yarn/cache/@types-nunjucks-npm-3.2.6-5125e5f97e-6b77fd2e5e.zip/node_modules/@types/nunjucks/",\
+      ["npm:3.2.7", {\
+        "packageLocation": "./.yarn/cache/@types-nunjucks-npm-3.2.7-96929cdc72-010881bf5b.zip/node_modules/@types/nunjucks/",\
         "packageDependencies": [\
-          ["@types/nunjucks", "npm:3.2.6"]\
+          ["@types/nunjucks", "npm:3.2.7"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -11271,10 +11271,10 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/__virtual__/express-nunjucks-virtual-c3738214d8/0/cache/express-nunjucks-npm-3.1.2-3e9cb7ed22-d5c259a26b.zip/node_modules/express-nunjucks/",\
         "packageDependencies": [\
           ["@types/express", "npm:4.17.23"],\
-          ["@types/nunjucks", "npm:3.2.6"],\
+          ["@types/nunjucks", "npm:3.2.7"],\
           ["express", "npm:5.1.0"],\
           ["express-nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.1.2"],\
-          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.4"],\
+          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.5"],\
           ["nunjucks-async-loader", "virtual:c3738214d8a0c61ecfcf9deb4a8cda6471d15a999412927ea7fc08bc15e5c6ad54bd55b49c15fb3fb6e9d2da18aa5d090bfd6f15bffdc0af12c311e62bc77310#npm:2.1.3"]\
         ],\
         "packagePeers": [\
@@ -15811,22 +15811,22 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["nunjucks", [\
-      ["npm:3.2.4", {\
-        "packageLocation": "./.yarn/cache/nunjucks-npm-3.2.4-c2cdc53bf5-8decb8bb76.zip/node_modules/nunjucks/",\
+      ["npm:3.2.5", {\
+        "packageLocation": "./.yarn/cache/nunjucks-npm-3.2.5-f3588f89b9-ac83b319e9.zip/node_modules/nunjucks/",\
         "packageDependencies": [\
-          ["nunjucks", "npm:3.2.4"]\
+          ["nunjucks", "npm:3.2.5"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.4", {\
-        "packageLocation": "./.yarn/__virtual__/nunjucks-virtual-3d4e1007f8/0/cache/nunjucks-npm-3.2.4-c2cdc53bf5-8decb8bb76.zip/node_modules/nunjucks/",\
+      ["virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.5", {\
+        "packageLocation": "./.yarn/__virtual__/nunjucks-virtual-084a3bd8fb/0/cache/nunjucks-npm-3.2.5-f3588f89b9-ac83b319e9.zip/node_modules/nunjucks/",\
         "packageDependencies": [\
           ["@types/chokidar", null],\
           ["a-sync-waterfall", "npm:1.0.1"],\
           ["asap", "npm:2.0.6"],\
           ["chokidar", "npm:4.0.3"],\
           ["commander", "npm:5.1.0"],\
-          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.4"]\
+          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.5"]\
         ],\
         "packagePeers": [\
           "@types/chokidar",\
@@ -15846,9 +15846,9 @@ const RAW_RUNTIME_STATE =
       ["virtual:c3738214d8a0c61ecfcf9deb4a8cda6471d15a999412927ea7fc08bc15e5c6ad54bd55b49c15fb3fb6e9d2da18aa5d090bfd6f15bffdc0af12c311e62bc77310#npm:2.1.3", {\
         "packageLocation": "./.yarn/__virtual__/nunjucks-async-loader-virtual-63fa503483/0/cache/nunjucks-async-loader-npm-2.1.3-f64deb1d0f-87520b3000.zip/node_modules/nunjucks-async-loader/",\
         "packageDependencies": [\
-          ["@types/nunjucks", "npm:3.2.6"],\
+          ["@types/nunjucks", "npm:3.2.7"],\
           ["chokidar", "npm:3.6.0"],\
-          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.4"],\
+          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.5"],\
           ["nunjucks-async-loader", "virtual:c3738214d8a0c61ecfcf9deb4a8cda6471d15a999412927ea7fc08bc15e5c6ad54bd55b49c15fb3fb6e9d2da18aa5d090bfd6f15bffdc0af12c311e62bc77310#npm:2.1.3"]\
         ],\
         "packagePeers": [\
@@ -17650,7 +17650,7 @@ const RAW_RUNTIME_STATE =
           ["@types/jest", "npm:29.5.14"],\
           ["@types/lodash", "npm:4.14.195"],\
           ["@types/node", "npm:22.16.0"],\
-          ["@types/nunjucks", "npm:3.2.6"],\
+          ["@types/nunjucks", "npm:3.2.7"],\
           ["@types/pa11y", "npm:5.3.7"],\
           ["@types/require-directory", "npm:2.1.6"],\
           ["@types/serve-favicon", "npm:2.5.7"],\
@@ -17693,7 +17693,7 @@ const RAW_RUNTIME_STATE =
           ["mini-css-extract-plugin", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:2.7.6"],\
           ["nock", "npm:13.3.1"],\
           ["nodemon", "npm:2.0.22"],\
-          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.4"],\
+          ["nunjucks", "virtual:5c86d93bc614dcc07528a847be8e69a11d4241faf459870c8d05a1091ebe7795b3662598c52ebf26e4b4ca32b1afcdc5b785498f8d4aecbf706a70c82f8b004d#npm:3.2.5"],\
           ["pa11y", "npm:8.0.0"],\
           ["playwright", "npm:1.46.0"],\
           ["postcss", "npm:8.5.6"],\
